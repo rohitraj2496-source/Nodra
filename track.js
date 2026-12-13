@@ -1,6 +1,4 @@
 /* Nodra lead tracking: GA4 (gtag) + Microsoft Clarity.
-   Events: generate_lead, form_start, form_error, cta_click, demo_link_click,
-           email_click, demo_run, section_view.
    Also records first- and last-touch source so every lead email says where the visitor came from. */
 (function () {
   var KEY = 'nodra_attr';
@@ -55,22 +53,18 @@
     return s ? s.id : 'hero';
   }
   function text(el) { return (el.innerText || el.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 60); }
-  var page = /demo/.test(location.pathname) ? 'demo' : 'homepage';
+  var page = 'homepage';
 
   /* ---------- clicks ---------- */
-  var demoRan = false;
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[href]');
     if (a) {
       var href = a.getAttribute('href');
       if (/#audit$/.test(href)) track('cta_click', { cta_text: text(a), cta_location: where(a), page_type: page });
-      else if (/demo\.html/.test(href)) track('demo_link_click', { cta_text: text(a), cta_location: where(a), page_type: page });
       else if (/^mailto:/i.test(href)) track('email_click', { cta_location: where(a), page_type: page });
       else if (/wa\.me\//i.test(href)) track('whatsapp_click', { cta_location: where(a), page_type: page });
       return;
     }
-    var b = e.target.closest('button');
-    if (b && !demoRan && /run the pipeline/i.test(b.textContent)) { demoRan = true; track('demo_run', { page_type: page }); }
   }, true);
 
   /* ---------- form start (first interaction with the audit form) ---------- */
@@ -92,7 +86,7 @@
         if (en.isIntersecting && !seen[id]) { seen[id] = 1; track('section_view', { section: id, page_type: page }); io.unobserve(en.target); }
       });
     }, { threshold: 0.5 });
-    ['cases', 'pipeline', 'audit', 'run', 'library'].forEach(function (id) {
+    ['cases', 'pipeline', 'audit', 'outputs', 'why'].forEach(function (id) {
       var el = document.getElementById(id); if (el) io.observe(el);
     });
   }

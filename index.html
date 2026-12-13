@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Nodra.design — AI Creative Production Infrastructure for E-commerce</title>
+<title>Nodra.design — AI Creative Studio for E-commerce</title>
 <meta name="description" content="An AI creative studio engineered for product-accurate generation — studio-quality images and video at scale, without changing your product.">
 <link rel="canonical" href="https://nodra.design/">
 <meta name="theme-color" content="#09090A" media="(prefers-color-scheme: dark)">
@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="Nodra.design">
 <meta property="og:url" content="https://nodra.design/">
 <meta property="og:title" content="Nodra.design — AI creative studio, engineered for product accuracy">
-<meta property="og:description" content="Generic AI makes stunning visuals. It also changes your product. Ours doesn't — studio-quality images and video at scale, with your product intact.">
+<meta property="og:description" content="Product imagery, CGI and motion for e-commerce brands.">
 <meta property="og:image" content="https://nodra.design/img/colourblock.jpg">
 <meta property="og:image:width" content="1400">
 <meta property="og:image:height" content="1738">
@@ -336,16 +336,6 @@ footer{border-top:1px solid var(--hair);padding-block:44px 34px}
 .proof span{color:var(--ink-dim);font-size:11px;letter-spacing:.16em;text-transform:uppercase}
 @media (max-width:700px){.proof{grid-template-columns:1fr}}
 
-.pilot{border:1px solid var(--hair);background:var(--raise);padding:clamp(22px,3vw,40px);margin-top:34px;
- display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(20px,4vw,52px);align-items:start}
-.pilot h3{margin:0 0 6px;font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:clamp(21px,2.4vw,31px);letter-spacing:-.025em}
-.pilot ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
-.pilot li{display:flex;gap:11px;color:var(--ink-soft);font-size:14.5px}
-.pilot li::before{content:"";flex:none;width:5px;height:5px;border-radius:50%;background:var(--accent);margin-top:8px}
-.pilot__price{border-left:1px solid var(--hair);padding-left:clamp(18px,3vw,36px)}
-.pilot__fig{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(34px,4.4vw,56px);letter-spacing:-.035em;line-height:1}
-.pilot__then{margin:12px 0 0;color:var(--ink-dim);font-size:13px}
-@media (max-width:760px){.pilot{grid-template-columns:1fr;gap:22px}.pilot__price{border-left:0;border-top:1px solid var(--hair);padding:20px 0 0}}
 
 .founder{display:flex;gap:clamp(14px,2vw,22px);align-items:flex-start;border:1px solid var(--hair);padding:clamp(18px,2.2vw,26px);margin-top:clamp(14px,1.6vw,20px)}
 .founder .mono{color:var(--accent);flex:none;padding-top:3px}
@@ -485,6 +475,48 @@ footer{border-top:1px solid var(--hair);padding-block:44px 34px}
   :root:not([data-theme="light"]) .wa-card--mail .wa-card__num{color:#9AA5FF}}
 :root[data-theme="dark"] .wa-card--mail{background:linear-gradient(rgba(91,108,240,.1),rgba(91,108,240,.1)),var(--ground);border-color:rgba(91,108,240,.32)}
 :root[data-theme="dark"] .wa-card--mail .wa-card__num{color:#9AA5FF}
+:root:root{--ink-soft:color-mix(in srgb,var(--ink) 76%,var(--ground));--ink-dim:color-mix(in srgb,var(--ink) 65%,var(--ground))}
+[hidden]{display:none!important}
+.hero{display:grid;grid-template-columns:1.36fr 1fr;gap:4vw;align-items:center;padding-block:105px 48px;min-height:0}
+.hero h1{font-size:clamp(42px,5.15vw,76px);text-wrap:initial}
+.hero h1 em{line-height:1.06;font-size:1.03em}
+.film video{width:100%;display:block;aspect-ratio:720/894;object-fit:cover}
+.film,.pj__art{position:relative}
+.toggle,dialog button,.choices button{border:1px solid var(--hair);border-radius:40px;background:transparent;padding:10px 18px;cursor:pointer}
+.toggle{position:absolute;bottom:14px;right:14px;color:white;background:#101012df;font-size:13px;z-index:6}
+.pad{padding-block:clamp(44px,6vw,88px);border-top:1px solid var(--hair)}
+.choices,.labels,dialog div{display:flex;gap:10px;margin:28px 0 12px;align-items:center}
+.choices{flex-wrap:wrap}
+.choices [aria-pressed=true],.choices button:hover{background:var(--ink);color:var(--ground)}
+.labels,dialog div{justify-content:space-between;margin:12px 0}
+.services,.pair{display:grid;gap:16px;grid-template-columns:repeat(4,1fr);margin-top:40px}
+.pair{grid-template-columns:1fr 1fr}
+.tile{width:auto;min-width:0}
+.tile__art img{width:100%;height:100%;object-fit:cover}
+.compare{--pct:50%;position:relative;margin-top:32px;overflow:hidden}
+.compare img{width:100%;aspect-ratio:1.6}
+.compare img+img,.compare input{position:absolute;inset:0}
+.compare img+img{clip-path:inset(0 calc(100% - var(--pct)) 0 0)}
+.compare input{margin:0;width:100%;height:100%;opacity:0;cursor:ew-resize}
+.compare i{position:absolute;left:var(--pct);top:50%;transform:translate(-50%,-50%);background:var(--accent);color:white;border-radius:50%;padding:12px;line-height:1;font-style:normal}
+.compare i:before{content:"";position:absolute;left:50%;height:200vh;top:-100vh;width:2px;background:var(--accent);z-index:-1}
+.compare:focus-within,:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.pj__art[role]{cursor:zoom-in}
+dialog{max-width:96vw;max-height:98dvh;background:#101012;color:white;border:none;padding:12px}
+dialog::backdrop{background:#09090af2}
+dialog>button{position:absolute;right:18px;top:18px;background:#101012df;font-size:22px}
+dialog img{max-height:76dvh;max-width:88vw;margin:auto}
+dialog div{margin-bottom:0}
+dialog button{border-color:#888}
+.wa-card{max-width:min(100%,780px)}
+.pj__badge{pointer-events:none}
+@media(max-width:1000px){.services{grid-template-columns:1fr 1fr}}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-block:98px 32px;gap:32px}.hero h1{font-size:clamp(35px,9.6vw,61px)}.hero__sub{max-width:52ch}.ctas{flex-direction:row;gap:8px}.ctas .btn,.choices button{font-size:13px;padding:12px 14px}.choices{gap:6px}.pair{grid-template-columns:1fr}.nav__cta{font-size:10px;letter-spacing:.06em}.film video{max-height:76svh}.field input,.field textarea{font-size:16px}}
+@media(max-width:550px){.services{grid-template-columns:1fr}.nav{gap:4px}.nav__cta{padding-inline:10px}.pj__badge{top:12px;bottom:auto}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.project,.hero>div{animation:sentIn .5s var(--ease)}}
+@media(min-width:761px){.pgrid{columns:2}.pgrid .pj__art img,.pgrid .pj__art video{aspect-ratio:1/1;object-fit:cover}.pgrid .pj:nth-child(3) img{aspect-ratio:16/9}.pgrid .pj:nth-child(1) img,.pgrid .pj:nth-child(2) video{aspect-ratio:4/5}}
+@media(min-width:801px){.compare,.labels{max-width:920px}.compare{margin-inline:auto}.labels{margin-inline:auto}}
+@media(max-width:420px){.choices button{padding-inline:11px}}
 </style>
 <script type="text/javascript">
   (function(c,l,a,r,i,t,y){
@@ -508,273 +540,52 @@ footer{border-top:1px solid var(--hair);padding-block:44px 34px}
 
 <a class="skip" href="#top">Skip to content</a>
 <div class="grain" aria-hidden="true"></div>
-<div class="cursor" aria-hidden="true"></div>
-<div class="cursor-dot" aria-hidden="true"></div>
-
-<div class="loader" id="loader">
-  <div>
-    <div class="mono" style="opacity:.5;margin-bottom:14px">Nodra.design — AI creative production infrastructure</div>
-    <div class="loader__n"><span id="count">00</span></div>
-  </div>
-  <p class="mono" style="opacity:.5;max-width:30ch;text-align:right">One product. <br>Every asset a launch needs.</p>
-  <div class="loader__bar" id="bar"></div>
-</div>
-
 <header class="nav" id="nav">
   <a href="#top" class="mark">nodra<span>.design</span></a>
   <nav class="nav__links" aria-label="Primary">
-    <a class="lnk mono scramble" href="#problem"><span>Problem</span></a>
-    
-    <a class="lnk mono scramble" href="#outputs"><span>Outputs</span></a>
-    <a class="lnk mono scramble" href="#pipeline"><span>Pipeline</span></a>
-    <a class="lnk mono scramble" href="#cases"><span>Work</span></a>
-    <a class="nav__cta mono" href="#audit"><span class="full">Book a Production Audit</span><span class="short">Book an Audit</span></a>
-  </nav>
-</header>
+<a class="lnk mono" href="#cases">Work</a><a class="lnk mono" href="#outputs">Capabilities</a><a class="lnk mono" href="#pipeline">Process</a><a class="lnk mono" href="#why">About</a><a class="nav__cta mono" href="#audit"><span>Start a Project ↗</span></a></nav></header>
+<main id="top"><section class="hero wrap"><div>    <div class="eyebrow mono">AI creative studio for e-commerce</div>
 
-<main id="top">
-
-  <!-- 01 HERO -->
-  <section class="hero wrap">
-    <div class="d3 d3--hero d3--float" data-par3="-40"><svg viewBox="0 0 200 200" aria-hidden="true"><defs>
-<radialGradient id="s1a" cx="34%" cy="28%" r="78%"><stop offset="0" stop-color="#FFC9B4"/><stop offset=".55" stop-color="#FF4A21"/><stop offset="1" stop-color="#5A1607"/></radialGradient>
-<radialGradient id="s1b" cx="30%" cy="24%" r="26%"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
-<filter id="s1f" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter></defs>
-<ellipse cx="104" cy="178" rx="62" ry="10" fill="#000" opacity=".28" filter="url(#s1f)"/>
-<circle cx="100" cy="96" r="78" fill="url(#s1a)"/>
-<ellipse cx="74" cy="66" rx="30" ry="22" fill="url(#s1b)" transform="rotate(-24 74 66)"/>
-<circle cx="100" cy="96" r="78" fill="none" stroke="#fff" stroke-opacity=".16"/></svg></div>
-    <div class="d3 d3--hero2 d3--float2" data-par3="26"><svg viewBox="0 0 200 200" aria-hidden="true"><defs>
-<radialGradient id="s2a" cx="34%" cy="28%" r="78%"><stop offset="0" stop-color="#EFEFF2"/><stop offset=".55" stop-color="#A9AEC4"/><stop offset="1" stop-color="#3A3E52"/></radialGradient>
-<radialGradient id="s2b" cx="30%" cy="24%" r="26%"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
-<filter id="s2f" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter></defs>
-<ellipse cx="104" cy="178" rx="62" ry="10" fill="#000" opacity=".28" filter="url(#s2f)"/>
-<circle cx="100" cy="96" r="78" fill="url(#s2a)"/>
-<ellipse cx="74" cy="66" rx="30" ry="22" fill="url(#s2b)" transform="rotate(-24 74 66)"/>
-<circle cx="100" cy="96" r="78" fill="none" stroke="#fff" stroke-opacity=".16"/></svg></div>
-    <div class="eyebrow mono">AI creative studio for e-commerce</div>
-    <h1 id="heroType">Generic AI makes stunning visuals. It also <em>changes your product.</em></h1>
-    <p class="hero__kick">Ours doesn't.</p>
-    <div class="ps">
-      <div class="ps__row"><span class="ps__k mono">Problem</span><p>General-purpose AI tools can create stunning visuals, but they rarely keep the product they were given. Geometry drifts. Finishes shift. Brand marks go missing.</p></div>
-      <div class="ps__row ps__row--sol"><span class="ps__k mono">Solution</span><p>An AI creative studio engineered for product-accurate generation — scalable, studio-quality images and video, with your product's design, details and brand information intact.</p></div>
-    </div>
-    <div class="ctas">
-      <a class="btn btn--fill magnetic swapper" href="#audit"><span class="sw-a">Book a Production Audit</span><span class="sw-b">Let's look at your launch</span><span>→</span></a>
-      <a class="btn magnetic" href="#pipeline"><span>See How It Works</span></a>
-    </div>
-    <div class="hero__strip mono">
-      <span>One product in</span><span>Every channel asset out</span><span>PDP · Marketplace · Campaign · Video</span><span>Delhi NCR, India</span>
-    </div>
-  </section>
-
-  <!-- 02 PROBLEM -->
-  <section class="wrap pad" id="problem">
-    <div class="eyebrow mono">01 — The production problem</div>
-    <h2 class="sec display">E-commerce moves fast. <br>Making the assets doesn't.</h2>
-    <p class="lede">Each launch opens another queue: studio shoots, CGI, PDP imagery, marketplace adaptations, campaign creatives, video, and a format for every placement.</p>
-    <div class="pain">
-      <div><span class="mono" style="color:var(--accent)">01</span><div><h3>Expensive studio and agency workflows</h3><p>Each new SKU restarts the same cost base. Sets, shoots, retouch, agency rounds.</p></div></div>
-      <div><span class="mono" style="color:var(--accent)">02</span><div><h3>Slow production and revisions</h3><p>Launch dates are fixed. Timelines and revision rounds are not.</p></div></div>
-      <div><span class="mono" style="color:var(--accent)">03</span><div><h3>Hard to scale across SKUs and markets</h3><p>Colourways, marketplaces and formats multiply the work long after the shoot wraps.</p></div></div>
-    </div>
-  </section>
-
-  <!-- 03 THE SHIFT — branching visual -->
-  <section class="wrap pad" id="shift">
-    <div class="d3 d3--shift d3--float2" data-par3="34"><svg viewBox="0 0 220 220" aria-hidden="true"><defs>
-<linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2F1ED" stop-opacity=".9"/><stop offset=".45" stop-color="#C9CBD6" stop-opacity=".75"/><stop offset="1" stop-color="#FF4A21" stop-opacity=".55"/></linearGradient></defs>
-<path d="M112 16c34 0 76 22 84 58 9 37-19 62-33 86-15 25-25 46-55 44-31-2-63-21-79-50C13 124 8 87 27 60 47 32 78 16 112 16Z" fill="url(#bg1)"/>
-<path d="M62 62c16-18 40-28 62-24" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="7" stroke-linecap="round"/></svg></div>
-    <div class="eyebrow mono">02 — The Nodra shift</div>
-    <h2 class="sec display">One product in. <br>A whole creative system out.</h2>
-    <p class="lede">Your product goes in once. Your brand rules and channel formats are built into the workflow, so nothing gets rebuilt by hand.</p>
-
-    <svg class="fan" id="fan" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid meet" aria-label="One product branching into many production-ready assets" style="margin-top:46px">
-      <g class="edges" fill="none">
-        <path class="edge" d="M250 280 C440 280 470 60 700 60"/>
-        <path class="edge" d="M250 280 C440 280 470 130 700 130"/>
-        <path class="edge" d="M250 280 C440 280 470 200 700 200"/>
-        <path class="edge" d="M250 280 C440 280 470 270 700 270"/>
-        <path class="edge" d="M250 280 C440 280 470 340 700 340"/>
-        <path class="edge" d="M250 280 C440 280 470 410 700 410"/>
-        <path class="edge" d="M250 280 C440 280 470 480 700 480"/>
-      </g>
-      <g class="outnodes">
-        <g><rect class="node" x="700" y="36" width="270" height="48" rx="4"/><text class="lbl" x="722" y="66">PDP imagery</text></g>
-        <g><rect class="node" x="700" y="106" width="270" height="48" rx="4"/><text class="lbl" x="722" y="136">Lifestyle CGI</text></g>
-        <g><rect class="node" x="700" y="176" width="270" height="48" rx="4"/><text class="lbl" x="722" y="206">Marketplace banners</text></g>
-        <g><rect class="node" x="700" y="246" width="270" height="48" rx="4"/><text class="lbl" x="722" y="276">Feature KVs</text></g>
-        <g><rect class="node" x="700" y="316" width="270" height="48" rx="4"/><text class="lbl" x="722" y="346">Performance creatives</text></g>
-        <g><rect class="node" x="700" y="386" width="270" height="48" rx="4"/><text class="lbl" x="722" y="416">Short-form video</text></g>
-        <g><rect class="node" x="700" y="456" width="270" height="48" rx="4"/><text class="lbl" x="722" y="486">Variants &amp; colourways</text></g>
-      </g>
-      <g>
-        <rect class="node" x="92" y="228" width="158" height="104" rx="6"/>
-        <rect class="core" x="140" y="252" width="44" height="56" rx="8"/>
-        <rect x="148" y="260" width="28" height="40" rx="4" fill="#09090A" opacity=".55"/>
-        <text class="lbl" x="92" y="360">Your product</text>
-      </g>
-      <text class="lbl" x="400" y="262" text-anchor="middle" style="letter-spacing:.2em">Nodra pipeline</text>
-    </svg>
-    <div class="fan-m" aria-hidden="true">
-      <div class="fan-m__src"><div class="fan-m__dev"></div><span class="mono">Your product</span></div>
-      <div class="fan-m__pipe mono">Nodra pipeline</div>
-      <ul class="fan-m__out">
-        <li>PDP imagery</li><li>Lifestyle CGI</li><li>Marketplace banners</li><li>Feature KVs</li>
-        <li>Performance creatives</li><li>Short-form video</li><li>Variants &amp; colourways</li>
-      </ul>
-    </div>
-  </section>
-
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee__row"><span>Product fidelity</span><span>E-commerce expertise</span><span>Production automation</span><span>Brand consistency</span><span>One product. Every asset.</span></div>
-    <div class="marquee__row"><span>Product fidelity</span><span>E-commerce expertise</span><span>Production automation</span><span>Brand consistency</span><span>One product. Every asset.</span></div>
-  </div>
-
-  <!-- 05 OUTPUTS -->
-  <section id="outputs">
-    <div class="wrap pad" style="padding-bottom:0">
-      <div class="eyebrow mono">03 — What Nodra produces</div>
-      <h2 class="sec display">Everything a launch needs. <br>One run.</h2>
-    </div>
-    <div class="pin" id="pin">
-      <div class="track" id="track">
-
-        <article class="tile"><div class="tile__art"><figure data-par>
-          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#0C0C0E"/><rect x="160" y="50" width="80" height="200" rx="16" fill="#1D1D20"/><rect x="168" y="58" width="64" height="184" rx="10" fill="#FF4A21" opacity=".9"/><path d="M60 250h280" stroke="#F2F1ED" stroke-opacity=".18"/></svg>
-        </figure></div><div class="tile__body"><span class="mono">01</span><h3>PDP / Product imagery</h3><p>Every angle, crop and background a product page needs.</p></div></article>
-
-        <article class="tile"><div class="tile__art"><figure data-par>
-          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#15100E"/><circle cx="200" cy="150" r="96" fill="#FF4A21" opacity=".9"/><rect x="172" y="76" width="56" height="150" rx="14" fill="#0B0B0C"/><ellipse cx="230" cy="248" rx="90" ry="12" fill="#000" opacity=".4"/></svg>
-        </figure></div><div class="tile__body"><span class="mono">02</span><h3>Lifestyle CGI</h3><p>Scenes, light and context built around the product.</p></div></article>
-
-        <article class="tile"><div class="tile__art"><figure data-par>
-          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#0C0C0E"/><rect x="30" y="60" width="180" height="100" rx="4" fill="#1B1B1E"/><rect x="30" y="176" width="120" height="64" rx="4" fill="#FF4A21"/><rect x="226" y="60" width="144" height="180" rx="4" fill="#1B1B1E"/><rect x="242" y="80" width="60" height="8" rx="4" fill="#F2F1ED" opacity=".5"/></svg>
-        </figure></div><div class="tile__body"><span class="mono">03</span><h3>Marketplace banners</h3><p>Amazon, Flipkart and D2C formats, sized and named.</p></div></article>
-
-        <article class="tile"><div class="tile__art"><figure data-par>
-          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#0C0C0E"/><rect x="150" y="40" width="100" height="220" rx="18" fill="#1D1D20"/><g stroke="#FF4A21" stroke-width="1.4" fill="none"><path d="M150 100H70M250 100h80M150 190H70M250 190h80"/></g><circle cx="70" cy="100" r="4" fill="#FF4A21"/><circle cx="330" cy="190" r="4" fill="#FF4A21"/></svg>
-        </figure></div><div class="tile__body"><span class="mono">04</span><h3>Feature KVs</h3><p>One hero visual per feature story, consistent across the range.</p></div></article>
-
-        <article class="tile"><div class="tile__art"><figure data-par>
-          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#0C0C0E"/><g fill="#F2F1ED" fill-opacity=".14"><rect x="40" y="180" width="44" height="80"/><rect x="100" y="150" width="44" height="110"/><rect x="160" y="120" width="44" height="140"/><rect x="220" y="140" width="44" height="120"/></g><rect x="280" y="90" width="44" height="170" fill="#FF4A21"/><path d="M40 170 L120 140 L180 110 L240 130 L300 80" stroke="#F2F1ED" stroke-width="2" fill="none"/></svg>
-        </figure></div><div class="tile__body"><span class="mono">05</span><h3>Performance creatives</h3><p>Built as variants, iterated against what actually converts.</p></div></article>
-
-        <article class="tile"><div class="tile__art"><figure data-par>
-          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#0C0C0E"/><rect x="60" y="60" width="280" height="180" rx="6" fill="#18181B"/><path d="M186 122l52 28-52 28z" fill="#FF4A21"/><rect x="60" y="248" width="180" height="4" rx="2" fill="#FF4A21"/><rect x="240" y="248" width="100" height="4" rx="2" fill="#F2F1ED" opacity=".2"/></svg>
-        </figure></div><div class="tile__body"><span class="mono">06</span><h3>Short-form video</h3><p>Teasers and social cuts generated, graded and delivered.</p></div></article>
-
-        <article class="tile"><div class="tile__art"><figure data-par>
-          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#0C0C0E"/><rect x="40" y="70" width="70" height="160" rx="14" fill="#FF4A21"/><rect x="130" y="70" width="70" height="160" rx="14" fill="#F2F1ED" opacity=".85"/><rect x="220" y="70" width="70" height="160" rx="14" fill="#3A3A3E"/><rect x="310" y="70" width="70" height="160" rx="14" fill="#1B1B1E"/></svg>
-        </figure></div><div class="tile__body"><span class="mono">07</span><h3>Variants &amp; colourways</h3><p>Every finish in the range, matched to the real product.</p></div></article>
-
-        <article class="tile"><div class="tile__art"><figure data-par>
-          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#0C0C0E"/><g stroke="#FF4A21" stroke-opacity=".55" fill="none"><rect x="40" y="40" width="150" height="100"/><rect x="210" y="40" width="150" height="100"/><rect x="40" y="160" width="150" height="100"/><rect x="210" y="160" width="150" height="100"/></g><rect x="60" y="60" width="110" height="60" fill="#FF4A21" opacity=".8"/><rect x="230" y="180" width="110" height="60" fill="#F2F1ED" opacity=".22"/></svg>
-        </figure></div><div class="tile__body"><span class="mono">08</span><h3>Campaign assets</h3><p>One campaign idea, adapted across every placement.</p></div></article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- 06 PIPELINE -->
-  <section class="wrap pad" id="pipeline">
-    <div class="d3 d3--pipe d3--spin" data-par3="-28"><svg viewBox="0 0 200 200" aria-hidden="true"><defs>
-<linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF7A4D"/><stop offset=".5" stop-color="#FF4A21"/><stop offset="1" stop-color="#8A2410"/></linearGradient>
-<linearGradient id="tg2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
-<g transform="rotate(-18 100 100)">
-<ellipse cx="100" cy="100" rx="76" ry="30" fill="none" stroke="url(#tg)" stroke-width="22"/>
-<ellipse cx="100" cy="100" rx="76" ry="30" fill="none" stroke="url(#tg2)" stroke-width="5"/>
-</g></svg></div>
-    <div class="eyebrow mono">04 — The pipeline</div>
-    <h2 class="sec display">One input. Seven stages. <br>Every channel.</h2>
-    <p class="lede">From a single reference to shelf-ready output, without rebuilding each asset from scratch.</p>
-    <div class="pipe" id="pipe">
-      <div class="pipe__spine"></div><div class="pipe__fill" id="pipeFill"></div>
-      <div class="pstep"><b>01</b><div><h3>Product</h3><p>The real device, its dimensions, finishes and the details that have to stay true.</p></div></div>
-      <div class="pstep"><b>02</b><div><h3>Brand + product intelligence</h3><p>Guidelines, colourways, channel rules and past creative encoded once.</p></div></div>
-      <div class="pstep"><b>03</b><div><h3>Creative direction</h3><p>Angles, light, scenes and the story each asset has to carry — locked before production.</p></div></div>
-      <div class="pstep"><b>04</b><div><h3>AI production</h3><p>The set is generated in one pass: every angle, colourway and scene.</p></div></div>
-      <div class="pstep"><b>05</b><div><h3>Automated adaptation</h3><p>Masters resized, recomposed and named for each channel automatically.</p></div></div>
-      <div class="pstep"><b>06</b><div><h3>Fidelity &amp; brand QA</h3><p>Each output checked against the real product and your brand rules before it ships.</p></div></div>
-      <div class="pstep"><b>07</b><div><h3>Production-ready delivery</h3><p>Sized, labelled and handed over ready to upload, not ready to rework.</p></div></div>
-    </div>
-  </section>
-
-  <!-- 07 BEFORE VS -->
-  <section class="wrap pad" id="compare">
-    <div class="eyebrow mono">05 — Before vs Nodra</div>
-    <h2 class="sec display">What used to take days <br>can happen in hours.</h2>
-    <div class="vs">
-      <div>
-        <h3 style="color:var(--ink-soft)">Traditional production</h3>
-        <ul class="flow">
-          <li><span>01</span>Studio booking</li><li><span>02</span>Shoot</li><li><span>03</span>Retouch</li>
-          <li><span>04</span>Revisions</li><li><span>05</span>Adaptations</li><li><span>06</span>Marketplace versions</li>
-        </ul>
-      </div>
-      <div class="vs--n">
-        <h3>Nodra</h3>
-        <ul class="flow">
-          <li><span>01</span>Product</li><li><span>02</span>AI production</li><li><span>03</span>Fidelity QA</li><li><span>04</span>Multi-channel assets</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- 08 PROJECTS -->
-  <section class="wrap pad" id="cases">
-    <div class="eyebrow mono">06 — Selected work</div>
-    <h2 class="sec display">One product reference. <br>A full campaign set.</h2>
-    <p class="lede">One skincare reference, rebuilt into the formats a launch needs, then set in motion. Same bottle, same jar, same finish in each frame.</p>
-
-    <div class="pgrid">
+<h1>Change the world around it.<br><em>Keep the product true.</em></h1>
+<p class="hero__sub">We create product images, campaigns and films for e-commerce brands. From the curve of a case to the finish on a bottle, we check the details against your original.</p>
+<div class="ctas"><a class="btn btn--fill" href="#audit">Start a Project ↗</a><a class="btn" href="#cases">Explore Work ↓</a></div></div>
+<div class="film"><video muted loop playsinline preload="metadata" poster="img/poster.jpg" src="img/loop.mp4" aria-label="Skincare campaign film"></video></div></section>
+<section class="wrap pad" id="cases"><div class="eyebrow mono">01 — Selected work · Concept projects</div>
+<h2 class="sec display">See what’s possible.</h2>
+<div class="choices" aria-label="Choose a project"><button aria-pressed="true">Beauty</button><button aria-pressed="false">Lifestyle</button><button aria-pressed="false">Electronics</button></div>
+<div class="project"><p class="lede">One skincare duo, from a colour-blocked campaign to a close-up of the cream itself.</p>    <div class="pgrid">
       <figure class="pj">
         <div class="pj__art" data-cue="4:5 · campaign"><img src="img/colourblock.jpg" alt="Skincare serum bottle and cream jar on an acid lime and magenta colour-blocked set with glossy props" loading="lazy" width="1400" height="1738"></div>
-        <figcaption><span class="mono">01 · Campaign key visual</span><h3>Colour-block campaign</h3><p>Hero KV for paid social and campaign use. 4:5.</p></figcaption>
+        <figcaption><span class="mono">01 · Campaign key visual</span><h3>Colour-block campaign</h3><p>A portrait composition for paid social.</p></figcaption>
       </figure>
 
       <figure class="pj">
         <div class="pj__art" data-cue="6 seconds">
-          <video src="img/loop.mp4" poster="img/poster.jpg" autoplay muted loop playsinline preload="metadata" width="720" height="894"></video>
+          <video src="img/loop.mp4" poster="img/poster.jpg" muted loop playsinline preload="metadata" width="720" height="894"></video>
           <span class="pj__badge mono">Still → 6s motion</span>
         </div>
-        <figcaption><span class="mono">02 · Motion</span><h3>The same frame, animated</h3><p>The key visual above, turned into a six-second product film — no reshoot, no new set. The products hold their geometry while the scene moves around them.</p></figcaption>
+        <figcaption><span class="mono">02 · Motion</span><h3>The same frame, animated</h3><p>A six-second film built from the campaign image.</p></figcaption>
       </figure>
 
       <figure class="pj">
         <div class="pj__art" data-cue="16:9 · wide slot"><img src="img/banner.jpg" alt="Wide marketplace banner with three product pairs on pastel pedestals against colour-blocked panels" loading="lazy" width="1800" height="1005"></div>
-        <figcaption><span class="mono">03 · Marketplace</span><h3>Banner &amp; colourway set</h3><p>Wide slot built with clear space for headline copy, plus the variant run. 16:9.</p></figcaption>
+        <figcaption><span class="mono">03 · Marketplace</span><h3>Banner &amp; colourway set</h3><p>Three colourways in a wide marketplace placement.</p></figcaption>
       </figure>
 
       <figure class="pj">
         <div class="pj__art" data-cue="1:1 · detail"><img src="img/macro.jpg" alt="Macro beauty render with the products nestled in a sculpted cream swirl on ultraviolet" loading="lazy" width="1400" height="1400"></div>
-        <figcaption><span class="mono">04 · Texture</span><h3>Macro texture</h3><p>Claim-support detail for PDP and A+ modules. 1:1.</p></figcaption>
+        <figcaption><span class="mono">04 · Texture</span><h3>Macro texture</h3><p>A closer look at the cream for the product page.</p></figcaption>
       </figure>
 
    </div>
-
-    <div class="proof">
-      <div><b>1 reference</b><span>Input</span></div>
-      <div><b>4 channel assets + a 6s film</b><span>Output</span></div>
-      <div><b>Same afternoon</b><span>Turnaround</span></div>
-    </div>
-    <p class="pnote mono">Self-initiated production test · unbranded sample product · no client work shown</p>
-  </section>
-
-  <!-- 08B LIFESTYLE CGI -->
-  <section class="wrap pad" id="lifestyle">
-    <div class="eyebrow mono">07 — Lifestyle CGI</div>
-    <h2 class="sec display">One hoodie. One pair of buds. <br><em class="ls-em">Four worlds.</em></h2>
-    <p class="lede">One hero frame locked the model, the fit and the earbuds. Every colourway, every clip and the reel were built from it, so the product never drifts between frames.</p>
-
-    <div class="ls reveal">
+</div>
+<div class="project" hidden><p class="lede">Four colourways, four city scenes. Play each look or watch the full 16-second reel.</p>    <div class="ls reveal">
       <figure class="pj ls-reel">
         <div class="pj__art" data-cue="9:16 · 16 seconds">
-          <video src="img/fm-reel.mp4" poster="img/fm-reel-poster.jpg" autoplay muted loop playsinline preload="metadata" width="720" height="1280"></video>
+          <video src="img/fm-reel.mp4" poster="img/fm-reel-poster.jpg" muted loop playsinline preload="metadata" width="720" height="1280"></video>
           <span class="pj__badge mono">4 stills → 16s reel</span>
         </div>
-        <figcaption><span class="mono">Reel · 9:16</span><h3>Cut to the beat</h3><p>Each colourway animated into a photoreal clip, then cut to an original 120 BPM track for Reels and Shorts. Nothing to license.</p></figcaption>
+        <figcaption><span class="mono">Reel · 9:16</span><h3>Cut to the beat</h3><p>Four looks cut to an original 120 BPM track.</p></figcaption>
       </figure>
 
       <div class="ls-grid">
@@ -796,53 +607,23 @@ footer{border-top:1px solid var(--hair);padding-block:44px 34px}
         </button>
       </div>
     </div>
-
-    <div class="proof">
-      <div><b>1 hero frame</b><span>Input</span></div>
-      <div><b>4 colourways · 4 clips · 1 reel</b><span>Output</span></div>
-      <div><b>Under an hour</b><span>Turnaround</span></div>
-    </div>
-    <p class="pnote mono">Self-initiated production test · unbranded sample product · hover or tap a look to play its clip</p>
-  </section>
-
-  <!-- 09 WHY -->
-  <section class="wrap pad" id="why">
-    <div class="eyebrow mono">08 — Why Nodra</div>
-    <h2 class="sec display">Not another <br>AI image generator.</h2>
-    <p class="lede">An image generator hands you a picture and leaves the rest to you. We handle what comes after: fidelity checks against the real product, marketplace compliance, the full format matrix, and delivery. That is where the hours actually go.</p>
-    <div class="pill">
-      <div><span class="mono" style="color:var(--accent)">01</span><div><h3>Product fidelity</h3><p>The product survives the pipeline. Geometry, finish and marks intact.</p></div></div>
-      <div><span class="mono" style="color:var(--accent)">02</span><div><h3>E-commerce expertise</h3><p>Built by people who have shipped creative on the marketplaces you sell on, to the specs those marketplaces enforce.</p></div></div>
-      <div><span class="mono" style="color:var(--accent)">03</span><div><h3>Production automation</h3><p>The repetitive half of the job stops being a job.</p></div></div>
-      <div><span class="mono" style="color:var(--accent)">04</span><div><h3>Brand consistency</h3><p>Your rules applied at production time, not caught in review.</p></div></div>
-    </div>
-    <div class="founder">
-      <span class="mono">Who</span>
-      <p>Nodra is run by Rohit, who spent eight years building marketplace creative for consumer brands — Flipkart, Amazon India, and a top-five smartphone brand — before building the pipeline that replaces it.</p>
-    </div>
-  </section>
-
-  <div class="marquee marquee--alt" aria-hidden="true">
-    <div class="marquee__row"><span>PDP</span><span>Amazon</span><span>Flipkart</span><span>Shopify</span><span>Paid media</span><span>Social</span><span>Video</span></div>
-    <div class="marquee__row"><span>PDP</span><span>Amazon</span><span>Flipkart</span><span>Shopify</span><span>Paid media</span><span>Social</span><span>Video</span></div>
-  </div>
-
-  <!-- 10 VISION -->
-  <section class="wrap vision" id="vision">
-    <div class="d3 d3--vision" data-par3="18"><svg viewBox="0 0 400 200" aria-hidden="true"><defs>
-<linearGradient id="ag" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF4A21" stop-opacity=".0"/><stop offset=".5" stop-color="#FF4A21" stop-opacity=".55"/><stop offset="1" stop-color="#FF4A21" stop-opacity="0"/></linearGradient>
-<linearGradient id="ag2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F2F1ED" stop-opacity="0"/><stop offset=".5" stop-color="#F2F1ED" stop-opacity=".28"/><stop offset="1" stop-color="#F2F1ED" stop-opacity="0"/></linearGradient></defs>
-<path d="M20 180a180 180 0 0 1 360 0" fill="none" stroke="url(#ag)" stroke-width="2"/>
-<path d="M60 180a140 140 0 0 1 280 0" fill="none" stroke="url(#ag2)" stroke-width="1.5"/>
-<path d="M100 180a100 100 0 0 1 200 0" fill="none" stroke="url(#ag)" stroke-width="1"/></svg></div>
-    <div class="eyebrow mono" style="justify-content:center">09 — Future vision</div>
-    <h2 class="sec display">The creative layer <br>for e-commerce.</h2>
-    <p>Give Nodra one product and a campaign brief. Get back every asset the launch needs, across PDP, Amazon, Flipkart, Shopify, paid media, social and video.</p>
-    <div class="chips"><span class="chip">PDP</span><span class="chip">Amazon</span><span class="chip">Flipkart</span><span class="chip">Shopify</span><span class="chip">Paid media</span><span class="chip">Social</span><span class="chip">Video</span></div>
-  </section>
-
-  <!-- 11 FINAL CTA -->
-  <section class="wrap final" id="audit">
+</div>
+<div class="project" hidden><p class="lede">From a simple earbud packshot to a wide marketplace banner with room for the launch message.</p>
+<div class="pair"><figure class="pj"><div class="pj__art" data-cue="Reference"><img alt="Original earbuds and case" src="img/insp-ref.jpg"></div><figcaption>Product reference</figcaption></figure><figure class="pj"><div class="pj__art" data-cue="Campaign"><img alt="Earbuds on a graphite platform" src="img/insp-gen.jpg"></div><figcaption>Marketplace banner</figcaption></figure></div></div></section>
+<section class="wrap pad" id="outputs"><div class="eyebrow mono">02 — Capabilities</div><h2 class="sec display">From packshot to campaign.</h2><div class="services"><article class="tile"><div class="tile__art"><img loading="lazy" src="img/reference.jpg" alt=""></div><div class="tile__body"><span class="mono">01</span><h3>Product imagery</h3><p>Product pages, close-ups and feature images that show shoppers what they’re getting.</p></div></article><article class="tile"><div class="tile__art"><img loading="lazy" src="img/macro.jpg" alt=""></div><div class="tile__body"><span class="mono">02</span><h3>Campaigns & CGI</h3><p>Art direction, sets and lighting built around your product and the story of your launch.</p></div></article><article class="tile"><div class="tile__art"><img loading="lazy" src="img/fm-lime.jpg" alt=""></div><div class="tile__body"><span class="mono">03</span><h3>Motion & video</h3><p>Short films, animated campaign visuals and vertical edits for social feeds.</p></div></article><article class="tile"><div class="tile__art"><img loading="lazy" src="img/banner.jpg" alt=""></div><div class="tile__body"><span class="mono">04</span><h3>Catalogue production</h3><p>Colour variants, marketplace banners and exports sized for each placement.</p></div></article></div></section>  <section class="wrap pad" id="pipeline">
+    <div class="d3 d3--pipe d3--spin" data-par3="-28"><svg viewBox="0 0 200 200" aria-hidden="true"><defs>
+<linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF7A4D"/><stop offset=".5" stop-color="#FF4A21"/><stop offset="1" stop-color="#8A2410"/></linearGradient>
+<linearGradient id="tg2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<g transform="rotate(-18 100 100)">
+<ellipse cx="100" cy="100" rx="76" ry="30" fill="none" stroke="url(#tg)" stroke-width="22"/>
+<ellipse cx="100" cy="100" rx="76" ry="30" fill="none" stroke="url(#tg2)" stroke-width="5"/>
+</g></svg></div>
+<div class="eyebrow mono">03 — Process</div><h2 class="sec display">How we work.</h2>    <div class="pipe" id="pipe">
+      <div class="pipe__spine"></div><div class="pipe__fill" id="pipeFill"></div>
+<div class="pstep"><b>01</b><div><h3>Share your product</h3><p>Send photos or renders, brand guidelines and the list of places your creative will appear.</p></div></div><div class="pstep"><b>02</b><div><h3>Approve the direction</h3><p>Review one master visual and refine the composition, lighting and product details with us.</p></div></div><div class="pstep"><b>03</b><div><h3>Receive the full set</h3><p>We adapt the approved visual, check each version against your references and deliver files organised by channel.</p></div></div></div></section><section class="wrap pad" id="why"><div class="eyebrow mono">04 — Why Nodra</div><h2 class="sec display">The details make the difference.</h2>
+<p class="lede">We check shape, finish, colour and brand marks against your references. Slide to compare the earbuds with the finished banner.</p>
+<div class="compare"><img loading="lazy" src="img/insp-gen.jpg" alt="Finished banner"><img loading="lazy" src="img/insp-ref.jpg" alt="Original product"><i>↔</i><input type="range" min="0" max="100" value="50" aria-label="Reveal product reference"></div><div class="labels mono"><span>Reference</span><span>Campaign</span></div>
+<div class="founder"><span class="mono">Founder</span><p>Rohit Raj founded Nodra after more than eight years in e-commerce design, working on product launches and marketplace campaigns across Amazon and Flipkart.</p></div></section>  <section class="wrap final" id="audit">
     <div class="d3 d3--final d3--float" data-par3="-30"><svg viewBox="0 0 200 200" aria-hidden="true"><defs>
 <radialGradient id="s3a" cx="34%" cy="28%" r="78%"><stop offset="0" stop-color="#FFD9C9"/><stop offset=".55" stop-color="#FF6A3D"/><stop offset="1" stop-color="#6B1C09"/></radialGradient>
 <radialGradient id="s3b" cx="30%" cy="24%" r="26%"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
@@ -851,44 +632,14 @@ footer{border-top:1px solid var(--hair);padding-block:44px 34px}
 <circle cx="100" cy="96" r="78" fill="url(#s3a)"/>
 <ellipse cx="74" cy="66" rx="30" ry="22" fill="url(#s3b)" transform="rotate(-24 74 66)"/>
 <circle cx="100" cy="96" r="78" fill="none" stroke="#fff" stroke-opacity=".16"/></svg></div>
-    <div class="eyebrow mono">10 — Start here</div>
-    <h2 class="display">Your products are ready. <br>Your creative production <br>should be too.</h2>
-    <p class="lede">Start with one SKU. You approve the master before anything scales.</p>
 
-    <div class="pilot">
-      <div>
-        <h3>First-in-Series Pilot</h3>
-        <span class="mono" style="color:var(--ink-dim)">One SKU · seven working days</span>
-        <ul>
-          <li>One master render, approved by you before batch production starts</li>
-          <li>The full channel set built from it — PDP, marketplace, social</li>
-          <li>One 6-second motion cut from the same frame</li>
-          <li>Fidelity and brand QA on every output, sized and named for upload</li>
-        </ul>
-      </div>
-      <div class="pilot__price">
-        <span class="mono" style="color:var(--ink-dim)">Fixed price</span>
-        <div class="pilot__fig">₹60,000</div>
-        <p class="pilot__then">Ongoing work from ₹1,50,000 per month. Export pricing on request.</p>
-      </div>
-    </div>
-
-    <form class="form" id="auditForm" action="https://formspree.io/f/meaoldbv" method="POST" novalidate>
+<div class="eyebrow mono">05 — Contact</div><h2 class="display">Let’s create <br>something together.</h2><p class="lede">Tell us about your product, where the visuals will appear and when you need them.</p>    <form class="form" id="auditForm" action="https://formspree.io/f/meaoldbv" method="POST">
       <div class="field"><label for="f-name">Name <i class="req" aria-hidden="true">*</i></label><input id="f-name" name="name" type="text" autocomplete="name" required aria-required="true"></div>
-      <div class="field"><label for="f-co">Company <i class="req" aria-hidden="true">*</i></label><input id="f-co" name="company" type="text" autocomplete="organization" required aria-required="true"></div>
-      <div class="field"><label for="f-web">Website <i class="req" aria-hidden="true">*</i></label><input id="f-web" name="website" type="text" inputmode="url" placeholder="yourbrand.com" autocomplete="url" required aria-required="true"></div>
-      <div class="field"><label for="f-cat">Product category</label>
-        <select id="f-cat" name="category">
-          <option>Consumer electronics</option><option>Mobile / devices</option><option>Beauty &amp; personal care</option>
-          <option>Fashion &amp; accessories</option><option>Home &amp; appliances</option><option>Food &amp; beverage</option><option>Other</option>
-        </select>
-      </div>
-      <div class="field"><label for="f-email">Email <i class="req" aria-hidden="true">*</i></label><input id="f-email" name="email" type="email" autocomplete="email" required aria-required="true"></div>
-      <div class="field field--wide"><label for="f-launch">Upcoming launch</label><input id="f-launch" name="launch" type="text" placeholder="What's shipping, and when"></div>
-      <div class="field field--wide"><label for="f-chal">Current production challenge</label><textarea id="f-chal" name="challenge" placeholder="Where production is slowing you down today"></textarea></div>
-      <div class="form__foot">
-        <button class="btn btn--fill magnetic" id="submit" type="submit"><span>Book a Production Audit</span><span>→</span></button>
-        <a class="btn magnetic" href="demo.html"><span>See the live demo</span><span>↗</span></a>
+      <div class="field"><label for="f-email">Work email <i class="req" aria-hidden="true">*</i></label><input id="f-email" name="email" type="email" autocomplete="email" required aria-required="true"></div>
+
+<div class="field field--wide"><label for="brand">Brand or website (optional)</label><input id="brand" name="brand" autocomplete="organization"></div>
+<div class="field field--wide"><label for="brief">Tell us about your project *</label><textarea required id="brief" name="message" placeholder="What are you planning?"></textarea></div>      <div class="form__foot">
+        <button class="btn btn--fill magnetic" id="submit" type="submit"><span>Send Enquiry</span><span>→</span></button>
         <p class="form__note" id="formNote" role="status" aria-live="polite">We reply within one working day.</p>
       </div>
     </form>
@@ -912,19 +663,7 @@ footer{border-top:1px solid var(--hair);padding-block:44px 34px}
       <span class="wa-card__arrow" aria-hidden="true">→</span>
     </a>
 
-    <div class="sent" id="sentPanel" role="status" aria-live="polite">
-      <div class="sent__tick">✓</div>
-      <h3>Request received.</h3>
-      <p>Thanks — your production audit request is in. We reply within one working day, usually sooner.</p>
-      <ul>
-        <li>We'll come back with what the asset set would look like for your SKU</li>
-        <li>What the first-in-series pilot would cover, and the timeline</li>
-        <li>If it's a fit, a sample built on your actual product</li>
-      </ul>
-    </div>
-  </section>
-
-  <footer class="wrap">
+<div class="sent" id="sentPanel" role="status" tabindex="-1"><h3>Thanks for your brief.</h3><p>We’ll reply by email within one working day.</p></div></section>  <footer class="wrap">
     <div class="foot__top">
       <div>
         <a href="#top" class="mark">nodra<span>.design</span></a>
@@ -932,271 +671,57 @@ footer{border-top:1px solid var(--hair);padding-block:44px 34px}
       </div>
       <nav class="foot__nav mono" aria-label="Footer">
         <a href="#cases">Work</a><a href="#outputs">Capabilities</a><a href="#pipeline">How It Works</a>
-        <a href="#why">Why Nodra</a><a href="demo.html">Demo</a><a href="#audit">Contact</a>
+        <a href="#why">Why Nodra</a><a href="#audit">Contact</a>
       </nav>
-      <a class="btn magnetic" href="#audit"><span>Start a Production Conversation</span><span>→</span></a>
+      <a class="btn magnetic" href="#audit"><span>Start a Project</span><span>→</span></a>
     </div>
     <div class="foot__bot mono">
       <span>© 2026 Nodra.design</span>
       <span><a href="mailto:rohit@nodra.design">rohit@nodra.design</a></span>
-      <span>Delhi NCR · <span id="clock">--:--</span> IST · something's rendering</span>
+      <span>Delhi NCR · <span id="clock">--:--</span> IST</span>
     </div>
   </footer>
 </main>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
-<script>
-(function () {
-  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var G = !!(window.gsap && window.ScrollTrigger);
-  if (G) gsap.registerPlugin(ScrollTrigger);
-
-  /* split hero headline into masked words so it wraps naturally at any width */
-  (function(){
-    var h=document.getElementById('heroType'); if(!h) return;
-    var frag=document.createDocumentFragment(), first=true;
-    function word(content, isEm){
-      if(!first) frag.appendChild(document.createTextNode(' '));
-      first=false;
-      var w=document.createElement('span'); w.className='wm'+(isEm?' wm--em':'');
-      var i=document.createElement('span'); i.appendChild(content); w.appendChild(i); frag.appendChild(w);
-    }
-    Array.prototype.slice.call(h.childNodes).forEach(function(n){
-      if(n.nodeType===3){
-        n.textContent.split(/\s+/).forEach(function(t){ if(t) word(document.createTextNode(t),false); });
-      } else { word(n.cloneNode(true),true); }
-    });
-    h.innerHTML=''; h.appendChild(frag);
-  })();
-
-  /* clock */
-  function tick(){ var el=document.getElementById('clock');
-    if(el) el.textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Kolkata',hour12:false}).slice(0,5); }
-  tick(); setInterval(tick,1000);
-
-  /* preloader */
-  var loader=document.getElementById('loader'),cnt=document.getElementById('count'),bar=document.getElementById('bar'),n=0,fin=false;
-  var iv=setInterval(function(){ n=Math.min(100,n+Math.random()*9+4);
-    if(cnt)cnt.textContent=String(Math.floor(n)).padStart(2,'0'); if(bar)bar.style.width=n+'%';
-    if(n>=100){clearInterval(iv);setTimeout(done,320);} },85);
-  setTimeout(done,5000);
-  document.documentElement.style.overflow='hidden';
-  function done(){ if(fin)return; fin=true; if(loader)loader.classList.add('done');
-    document.documentElement.style.overflow=''; intro(); }
-
-  /* smooth scroll */
-  var lenis=null;
-  if(window.Lenis && !reduce){
-    lenis=new Lenis({duration:1.15,lerp:.09,smoothWheel:true});
-    if(G){ lenis.on('scroll',ScrollTrigger.update); gsap.ticker.add(function(t){lenis.raf(t*1000);}); gsap.ticker.lagSmoothing(0); }
-    else { (function r(t){lenis.raf(t);requestAnimationFrame(r);})(0); }
-  }
-  document.querySelectorAll('a[href^="#"]').forEach(function(a){
-    a.addEventListener('click',function(e){ var el=document.querySelector(a.getAttribute('href')); if(!el)return;
-      e.preventDefault(); if(lenis)lenis.scrollTo(el,{offset:-70}); else el.scrollIntoView({behavior:'smooth'}); });
-  });
-
-  /* nav border on scroll */
-  var nav=document.getElementById('nav');
-  addEventListener('scroll',function(){ nav.classList.toggle('stuck',scrollY>40); },{passive:true});
-
-  /* hero intro */
-  function intro(){ if(!G||reduce)return;
-    gsap.fromTo('#heroType .wm > span',{yPercent:112},{yPercent:0,duration:1.05,ease:'expo.out',stagger:.028});
-    gsap.fromTo('.hero .eyebrow, .hero__sub, .hero__kick, .ps__row, .ctas, .hero__strip, .nav',{autoAlpha:0,y:16},
-      {autoAlpha:1,y:0,duration:.9,ease:'expo.out',delay:.3,stagger:.07});
-  }
-
-  if(G && !reduce){
-    /* branching fan: draw edges, then pop nodes */
-    if(matchMedia('(min-width: 761px)').matches){
-      var edges=document.querySelectorAll('#fan .edge');
-      edges.forEach(function(p){ var L=p.getTotalLength(); gsap.set(p,{strokeDasharray:L,strokeDashoffset:L}); });
-      gsap.set('#fan .outnodes g',{autoAlpha:0,x:-22});
-      var fanTl=gsap.timeline({scrollTrigger:{trigger:'#fan',start:'top 78%',end:'bottom 60%',scrub:.6}});
-      fanTl.to('#fan .edge',{strokeDashoffset:0,duration:1,stagger:.1,ease:'none'})
-           .to('#fan .outnodes g',{autoAlpha:1,x:0,duration:.5,stagger:.08,ease:'power2.out'},'-=.8');
-    }
-
-    /* pinned horizontal outputs */
-    ScrollTrigger.matchMedia({'(min-width: 901px)':function(){
-      var pin=document.getElementById('pin'),track=document.getElementById('track');
-      if(!pin||!track)return;
-      /* the track must NOT clip: GSAP moves it, so its children sit outside its own
-         box. Clipping happens at the section instead. */
-      track.style.overflow='visible'; track.style.scrollbarWidth='none'; pin.style.overflow='hidden';
-      var d=function(){return track.scrollWidth-innerWidth;};
-      var hz=gsap.to(track,{x:function(){return -d();},ease:'none',
-        scrollTrigger:{trigger:pin,start:'top top',end:function(){return '+='+d();},pin:true,scrub:1,invalidateOnRefresh:true,anticipatePin:1}});
-      gsap.utils.toArray('[data-par]').forEach(function(f){
-        gsap.fromTo(f,{xPercent:-6},{xPercent:6,ease:'none',
-          scrollTrigger:{trigger:f.closest('.tile'),containerAnimation:hz,start:'left right',end:'right left',scrub:true}});
-      });
-    }});
-
-    /* pipeline progress */
-    var steps=gsap.utils.toArray('.pstep'), fill=document.getElementById('pipeFill');
-    ScrollTrigger.create({trigger:'#pipe',start:'top 72%',end:'bottom 70%',scrub:true,
-      onUpdate:function(s){ if(fill)fill.style.height=(s.progress*100)+'%';
-        var cut=Math.round(s.progress*steps.length);
-        steps.forEach(function(el,i){ el.classList.toggle('on',i<cut); }); }});
-
-    /* generic reveals */
-    gsap.utils.toArray('.fan-m__src, .fan-m__out li, .sec, .lede, .pain > div, .cs, .pill > div, .vs > div, .reveal:not(.tile), .chips, .form, .foot__top').forEach(function(el){
-      gsap.fromTo(el,{y:38,autoAlpha:0},{y:0,autoAlpha:1,duration:.9,ease:'expo.out',
-        scrollTrigger:{trigger:el,start:'top 90%',once:true}});
-    });
-  }
-
-  /* cursor + magnetic */
-  if(matchMedia('(pointer:fine)').matches && !reduce){
-    var c=document.querySelector('.cursor'),d=document.querySelector('.cursor-dot');
-    var mx=innerWidth/2,my=innerHeight/2,cx=mx,cy=my; c.style.opacity=d.style.opacity=1;
-    addEventListener('mousemove',function(e){ mx=e.clientX;my=e.clientY;
-      d.style.transform='translate3d('+mx+'px,'+my+'px,0)'; });
-    (function loop(){ cx+=(mx-cx)*.14; cy+=(my-cy)*.14;
-      c.style.transform='translate3d('+cx+'px,'+cy+'px,0)'; requestAnimationFrame(loop); })();
-    document.querySelectorAll('a,button,.tile,.cs,.pain > div,.pill > div,input,select,textarea').forEach(function(el){
-      el.addEventListener('mouseenter',function(){c.classList.add('hot');});
-      el.addEventListener('mouseleave',function(){c.classList.remove('hot');});
-    });
-    document.querySelectorAll('.magnetic').forEach(function(el){
-      el.addEventListener('mousemove',function(e){ var r=el.getBoundingClientRect();
-        el.style.transform='translate('+(e.clientX-r.left-r.width/2)*.24+'px,'+(e.clientY-r.top-r.height/2)*.34+'px)'; });
-      el.addEventListener('mouseleave',function(){el.style.transform='translate(0,0)';});
-    });
-  }
-
-  /* scramble nav */
-  var gl='ABCDEFGHIJKLMNOPQRSTUVWXYZ#%&*';
-  document.querySelectorAll('.scramble').forEach(function(link){
-    var t=link.querySelector('span'),o=t.textContent,run;
-    link.addEventListener('mouseenter',function(){ var f=0; clearInterval(run);
-      run=setInterval(function(){ t.textContent=o.split('').map(function(ch,i){
-          return i<f/2?o[i]:gl[Math.floor(Math.random()*gl.length)]; }).join('');
-        f++; if(f/2>o.length){clearInterval(run);t.textContent=o;} },30); });
-    link.addEventListener('mouseleave',function(){clearInterval(run);t.textContent=o;});
-  });
-
-  /* artifact preview serves pages without a trailing slash, so relative
-     links resolve one level up — point them at the published pages there */
-  if(/(^|\.)claude\.ai$/.test(location.hostname)){
-    document.querySelectorAll('a[href="demo.html"]').forEach(function(a){
-      a.href='https://claude.ai/artifact/TWU8g1xktST5QjQkiHAgr6'; a.target='_top';
-    });
-  }
-
-  /* abstract 3D decor: gentle scroll parallax */
-  if(G && !reduce){
-    gsap.utils.toArray('.d3').forEach(function(el){
-      gsap.to(el,{yPercent:parseFloat(el.dataset.par3||'20'),ease:'none',overwrite:'auto',
-        scrollTrigger:{trigger:el.closest('section'),start:'top bottom',end:'bottom top',scrub:1.2}});
-    });
-  }
-
-  /* project video: nudge autoplay, fall back to a tap-to-play affordance */
-  document.querySelectorAll('.pj video').forEach(function(v){
-    function attempt(){ var p=v.play(); if(p&&p.catch) p.catch(function(){ v.closest('.pj__art').classList.add('needs-tap'); }); }
-    if('IntersectionObserver' in window){
-      new IntersectionObserver(function(es){ es.forEach(function(e){ e.isIntersecting?attempt():v.pause(); }); },{threshold:.25}).observe(v);
-    } else attempt();
-    v.closest('.pj__art').addEventListener('click',function(){ v.paused?attempt():v.pause(); this.classList.remove('needs-tap'); });
-  });
-
-  /* ---------------------------------------------------------------
-     FORM ENDPOINT — paste your form URL between the quotes to go live.
-     Works with Formspree, Getform, Basin, Web3Forms, or your own /api route.
-     Left empty, the form falls back to opening a pre-filled email instead.
-     e.g. var FORM_ENDPOINT = "https://formspree.io/f/xxxxxxxx";
-  --------------------------------------------------------------- */
-  var FORM_ENDPOINT = "https://formspree.io/f/meaoldbv";
-  var CONTACT_EMAIL = "rohit@nodra.design";
-
-  var form=document.getElementById('auditForm'), note=document.getElementById('formNote');
-  function val(id){ var e=document.getElementById(id); return e?e.value.trim():''; }
-  function say(msg,ok){ if(!note)return; note.textContent=msg; note.classList.toggle('ok',!!ok); }
-
-  var sentPanel=document.getElementById('sentPanel');
-  function showSent(){
-    if(form) form.classList.add('hide');
-    if(sentPanel){ sentPanel.classList.add('show'); sentPanel.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'}); }
-  }
-
-  if(form) form.addEventListener('submit',function(e){
-    e.preventDefault();
-    /* Name, company, email and website are all compulsory. Website accepts
-       "acme.com" as readily as "https://acme.com" and is normalised before sending. */
-    var EMAIL=/^[^@\s]+@[^@\s]+\.[^@\s]+$/;
-    var SITE=/^(https?:\/\/)?([a-z0-9](-?[a-z0-9])*\.)+[a-z]{2,}(\/[^\s]*)?$/i;
-    var required=[['f-name','your name'],['f-co','your company'],['f-email','your email'],['f-web','your website']];
-    var missing=null;
-    required.forEach(function(r){
-      var el=document.getElementById(r[0]); if(!el) return;
-      var v=el.value.trim(), bad=!v;
-      if(!bad && r[0]==='f-email') bad=!EMAIL.test(v);
-      if(!bad && r[0]==='f-web')   bad=!SITE.test(v);
-      el.classList.toggle('err',bad);
-      if(bad && !missing) missing=r[1];
-    });
-    if(missing){
-      if(window.nodraTrack) nodraTrack.formError('homepage', missing);
-      say('Please add '+missing+' so we can reply.',false);
-      var firstBad=form.querySelector('.err'); if(firstBad) firstBad.focus();
-      return;
-    }
-    /* normalise the website so the value we send (and any native POST) is a real URL */
-    var webEl=document.getElementById('f-web');
-    if(webEl && !/^https?:\/\//i.test(webEl.value.trim())) webEl.value='https://'+webEl.value.trim();
-
-    var data={name:val('f-name'),company:val('f-co'),email:val('f-email'),website:val('f-web'),
-              category:val('f-cat'),launch:val('f-launch'),challenge:val('f-chal'),
-              source:'nodra.design — production audit'};
-    data._subject = 'Production audit request — ' + (data.company || data.name || 'New enquiry');
-    if(window.nodraTrack) Object.assign(data, nodraTrack.attribution());
-
-    if(!FORM_ENDPOINT){
-      var body=['Name: '+data.name,'Company: '+data.company,'Email: '+data.email,'Website: '+data.website,
-        'Product category: '+data.category,'Upcoming launch: '+data.launch,'','Current production challenge:',data.challenge].join('\n');
-      location.href='mailto:'+CONTACT_EMAIL+'?subject='+encodeURIComponent(data._subject)+'&body='+encodeURIComponent(body);
-      say('Opening your email app…',true);
-      return;
-    }
-
-    say('Sending…',false);
-    fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)})
-      .then(function(r){
-        if(r.ok){ if(window.nodraTrack) nodraTrack.lead('homepage', data); form.reset(); showSent(); }
-        else { r.json().then(function(j){
-                 var m=(j&&j.errors&&j.errors[0]&&j.errors[0].message)||'that request was rejected';
-                 say('Could not send ('+m+'). Email '+CONTACT_EMAIL+' and we\u2019ll pick it up.',false);
-               }).catch(function(){ say('Could not send. Email '+CONTACT_EMAIL+' and we\u2019ll pick it up.',false); });
-        }
-      })
-      .catch(function(){
-        /* fetch blocked (sandboxed preview, extension, offline) — let the browser POST the form natively */
-        say('Sending…',false);
-        form.removeAttribute('novalidate');
-        HTMLFormElement.prototype.submit.call(form);
-      });
-  });
-})();
-</script>
-<script>
-/* 07 Lifestyle CGI: hover (or tap) a look to play its clip */
-(function(){
-  var cards=document.querySelectorAll('.ls-card'); if(!cards.length) return;
-  var hover=window.matchMedia&&window.matchMedia('(hover:hover)').matches;
-  function start(c){ var v=c.querySelector('video'); c.classList.add('is-playing'); c.setAttribute('aria-pressed','true'); var p=v.play(); if(p&&p.catch) p.catch(function(){ stop(c); }); }
-  function stop(c){ var v=c.querySelector('video'); v.pause(); try{v.currentTime=0;}catch(e){} c.classList.remove('is-playing'); c.setAttribute('aria-pressed','false'); }
-  cards.forEach(function(c){
-    c.setAttribute('aria-pressed','false');
-    if(hover){ c.addEventListener('mouseenter',function(){start(c);}); c.addEventListener('mouseleave',function(){stop(c);}); }
-    c.addEventListener('click',function(){ if(hover) return; var on=c.classList.contains('is-playing'); cards.forEach(stop); if(!on) start(c); });
-    c.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); c.classList.contains('is-playing')?stop(c):start(c); } });
-  });
-})();
-</script>
-</body>
-</html>
+<dialog aria-label="Project gallery"><button aria-label="Close gallery">×</button><img alt=""><div><button aria-label="Previous image">←</button><span></span><button aria-label="Next image">→</button></div></dialog>
+<script>const all=q=>[...document.querySelectorAll(q)],one=q=>document.querySelector(q), motion=matchMedia('(prefers-reduced-motion:reduce)');
+const panels=all('.project'), tabs=all('.choices button');
+tabs.forEach((b,i)=>b.onclick=()=>{panels.forEach((p,k)=>{p.hidden=i!==k;tabs[k].setAttribute('aria-pressed',i===k)})});
+tabs[1].click();
+const watch=new IntersectionObserver(entries=>entries.forEach(({target:v,isIntersecting:on})=>{
+ if(!on){v.pause();return}
+ if(!motion.matches&&!v.dataset.paused)v.play().catch(()=>{});
+}),{threshold:.2});
+all('.film video,.pj__art video').forEach(v=>{
+ let b=document.createElement('button');b.className='toggle';v.after(b);b.textContent='Play ▶';
+ v.onplay=()=>b.textContent='Pause Ⅱ';v.onpause=()=>b.textContent='Play ▶';
+ b.onclick=()=>{if(v.paused){delete v.dataset.paused;v.play().catch(()=>v.controls=true)}else{v.dataset.paused=1;v.pause()}};
+ watch.observe(v)
+});
+all('.ls-card').forEach(c=>{
+ const v=c.querySelector('video');v.onplay=()=>{c.classList.add('is-playing');c.setAttribute('aria-pressed','true')};
+ v.onpause=()=>{c.classList.remove('is-playing');c.setAttribute('aria-pressed','false')};
+ c.onclick=()=>v.paused?v.play().catch(()=>{}):v.pause();
+ c.onpointerenter=e=>{if(e.pointerType==='mouse'&&!motion.matches)v.play().catch(()=>{})};
+ c.onpointerleave=e=>{if(e.pointerType==='mouse')v.pause()};
+ new IntersectionObserver(es=>{if(!es[0].isIntersecting)v.pause()}).observe(c)
+});
+const d=one('dialog'),pics=all('.pj__art img');let idx;
+function show(n){idx=(n+pics.length)%pics.length;const p=pics[idx];d.querySelector('img').src=p.src;d.querySelector('img').alt=p.alt;d.querySelector('span').textContent=(idx+1)+' / '+pics.length;if(!d.open)d.showModal()}
+pics.forEach((p,i)=>{let b=p.parentElement;b.tabIndex=0;b.setAttribute('role','button');b.setAttribute('aria-label','Enlarge '+p.alt);b.onclick=()=>show(i);b.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();show(i)}}});
+const [closeBtn,prev,next]=all('dialog button');closeBtn.onclick=()=>d.close();prev.onclick=()=>show(idx-1);next.onclick=()=>show(idx+1);
+d.onkeydown=e=>{if(e.key==='ArrowLeft')prev.click();if(e.key==='ArrowRight')next.click()};
+let x;d.ontouchstart=e=>x=e.touches[0].clientX;d.ontouchend=e=>{let delta=x-e.changedTouches[0].clientX;if(Math.abs(delta)>45)show(idx+Math.sign(delta))};
+one('.compare input').oninput=e=>one('.compare').style.setProperty('--pct',e.target.value+'%');
+const steps=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('on',e.isIntersecting)));all('.pstep').forEach(el=>steps.observe(el));
+function clock(){one('#clock').textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit'})}clock();setInterval(clock,30000);
+const f=one('form'),msg=one('#formNote'),send=one('#submit');
+f.onsubmit=async e=>{
+ e.preventDefault();if(send.disabled)return;
+ const data=Object.fromEntries(new FormData(f));for(let k of ['name','message'])if(!data[k].trim()){msg.textContent='Please complete your name and project brief.';f.elements[k].focus();return}
+ send.disabled=true;msg.textContent='Sending…';
+ try{const r=await fetch(f.action,{method:'POST',headers:{Accept:'application/json','Content-Type':'application/json'},body:JSON.stringify({...data,...window.nodraTrack?.attribution()}),signal:AbortSignal.timeout(15000)});
+ if(!r.ok)throw Error();f.classList.add('hide');one('#sentPanel').classList.add('show');one('#sentPanel').focus({preventScroll:true});one('#sentPanel').scrollIntoView({block:"center"});window.nodraTrack?.lead('homepage',data)
+ }catch{msg.textContent='Delivery unconfirmed. Please try again or email rohit@nodra.design.';window.nodraTrack?.formError('homepage','delivery')}finally{send.disabled=false}
+};
+</script></body></html>
