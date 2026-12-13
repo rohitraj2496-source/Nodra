@@ -60,7 +60,7 @@
     var a = e.target.closest('a[href]');
     if (a) {
       var href = a.getAttribute('href');
-      if (/#audit$/.test(href)) track('cta_click', { cta_text: text(a), cta_location: where(a), page_type: page });
+      if (/#contact$/.test(href)) track('cta_click', { cta_text: text(a), cta_location: where(a), page_type: page });
       else if (/^mailto:/i.test(href)) track('email_click', { cta_location: where(a), page_type: page });
       else if (/wa\.me\//i.test(href)) track('whatsapp_click', { cta_location: where(a), page_type: page });
       return;
@@ -71,7 +71,7 @@
   var started = false;
   document.addEventListener('focusin', function (e) {
     if (started) return;
-    var f = e.target.closest('#audit input, #audit select, #audit textarea');
+    var f = e.target.closest('#contact input, #contact select, #contact textarea');
     if (!f) return;
     started = true;
     track('form_start', { form_location: page, first_field: f.id || f.name || '' });
@@ -86,7 +86,7 @@
         if (en.isIntersecting && !seen[id]) { seen[id] = 1; track('section_view', { section: id, page_type: page }); io.unobserve(en.target); }
       });
     }, { threshold: 0.5 });
-    ['cases', 'pipeline', 'audit', 'outputs', 'why'].forEach(function (id) {
+    ['work', 'services', 'contact', 'studio'].forEach(function (id) {
       var el = document.getElementById(id); if (el) io.observe(el);
     });
   }
