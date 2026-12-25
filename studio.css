@@ -22,10 +22,4 @@ dialog{width:min(910px,94vw);background:#181615;color:white;border:1px solid #47
 .fthumb[aria-pressed=true]{outline:2px solid var(--orange);outline-offset:1px}
 .fnav .fthumb:focus-visible{outline:2px solid white;outline-offset:2px}
 @media(max-width:650px){.fstage img{height:min(52svh,108vw)}.fhead output{font-size:12px}}
-.spotlight{display:block;position:relative;width:100%;cursor:zoom-in}
-.annual .spotlight img{aspect-ratio:1.23;object-position:87% 50%}
-.spotlight:after{content:"↗";position:absolute;top:14px;left:14px;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#08182a90;border:1px solid #ffffff70;font-size:20px}
-.spotlight:hover:after{color:black;background:white}
-dialog:has(.full-kv){width:min(94vw,180svh);max-width:94vw}
-.full-kv{object-fit:contain;max-height:88svh}
 #emailHint{font-size:.86rem;margin-top:-12px}#emailHint.error{color:#ffad84}button:disabled{opacity:.65;cursor:wait}

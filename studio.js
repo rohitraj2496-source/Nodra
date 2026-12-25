@@ -130,4 +130,3 @@ function formeGallery(){
  go(0)
 }
 
-$('.spotlight')?.addEventListener('click',()=>show('<img class="full-kv" src="spotlight.png" alt="Ice-blue smartphone under twin spotlights above 6500 mAh">'))
