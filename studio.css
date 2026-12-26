@@ -23,3 +23,10 @@ dialog{width:min(910px,94vw);background:#181615;color:white;border:1px solid #47
 .fnav .fthumb:focus-visible{outline:2px solid white;outline-offset:2px}
 @media(max-width:650px){.fstage img{height:min(52svh,108vw)}.fhead output{font-size:12px}}
 #emailHint{font-size:.86rem;margin-top:-12px}#emailHint.error{color:#ffad84}button:disabled{opacity:.65;cursor:wait}
+
+.eclipse-link{display:block}
+.eclipse-link img{aspect-ratio:1.62}
+.eclipse-link figcaption{display:flex;justify-content:space-between;align-items:center;gap:14px}
+.eclipse-link b{font-weight:400;color:white;border-bottom:1px solid #fff8;padding-bottom:3px}
+.eclipse-link:hover b{color:var(--orange)}
+@media(max-width:550px){.eclipse-link figcaption{font-size:.8rem}}

@@ -18,10 +18,10 @@ function play(key,time){
  show('<video controls playsinline preload="auto" aria-label="'+titles[key]+'" src="'+(key==='ember'?'one-drop':key)+'.mp4"></video><div class="meta">'+titles[key]+'</div>')
  const v=$('video');v.muted=key!=='ember';if(time)v.addEventListener('loadedmetadata',()=>{v.currentTime=time},{once:true});v.play().catch(()=>{})
 }
-if(!annual){
+if($('.stills')){
  $('.stills').innerHTML=['Metal finish','Lens','Exploded view','Splash','Ripple','Final reveal'].map((x,i)=>'<button data-play="ember" data-time="'+[0,2,4,8,11,13][i]+'" aria-label="Play from '+x+'"><img src="drop'+(i+1)+'.webp" alt=""></button>').join('')
  $('.chapters').innerHTML=['Detail','Inside','Water','Reveal'].map((x,i)=>'<button data-play="ember" data-time="'+[0,4,8,13][i]+'"><small>0'+(i+1)+'</small> '+x+'</button>').join('')
-}else{
+}else if(annual){
  const quarters=[['Launch','The first reveal','Introduce the camera range with a single hero product. Approve the lens details, orange finish and product claims before adapting the master artwork.','exploded'],['Launch + refresh','A second model','Launch a compact model and refresh the first model’s marketplace artwork for the summer sales window.','frame5'],['Launch','Inside the flagship','Bring the flagship sensor into focus with a technical film and matching feature visuals for product pages.','frame4'],['Launch + refresh','Ready for retail','Launch the final model. Reuse approved assets for festive retail displays and seasonal marketplace placements.','range']]
  $('.qs').innerHTML=quarters.map((x,i)=>'<button aria-pressed="false">Q'+(i+1)+'<small>'+x[0]+'</small></button>').join('')
  all('.qs button').forEach((b,i)=>b.onclick=()=>{all('.qs button').forEach(el=>el.setAttribute('aria-pressed',el===b));let [scope,h,p,img]=quarters[i];$('.quarter').innerHTML='<img src="'+img+'.webp" alt="Ember campaign study"><div><div class="label">Q'+(i+1)+' / '+scope+'</div><h3>'+h+'</h3><p>'+p+'</p><a class="line" href="#scope">Check deliverables</a></div>'})
@@ -72,7 +72,7 @@ function brief(mode){
     for(const [k,v] of Object.entries(window.nodraTrack?.attribution?.()||{}))data.set(k,v)
     const r=await fetch(form.action,{method:'POST',body:data,headers:{Accept:'application/json'}})
     if(!r.ok)throw Error()
-    window.nodraTrack?.lead(annual?'partnerships':'homepage')
+    window.nodraTrack?.lead(annual?'partnerships':$('.eclipse')?'eclipse':'homepage')
     if(send.isConnected)show('<article><h3>Enquiry sent<span>.</span></h3><p>Thank you. We’ll reply to your work email.</p></article>')
    }catch{
     status.textContent='We couldn’t confirm delivery. Please retry or save the brief and email rohit@nodra.design.'
@@ -130,3 +130,16 @@ function formeGallery(){
  go(0)
 }
 
+
+if($('.eclipse')){
+ all('[data-enlarge]').forEach(button=>button.onclick=()=>{
+  const image=button.querySelector('img').cloneNode()
+  image.loading='eager'
+  image.className='eclipse-large'
+  show('')
+  view.append(image)
+ })
+ document.addEventListener('click',event=>{
+  if(event.target.closest('[data-brief],[data-enlarge]')) $('#film video').pause()
+ })
+}
