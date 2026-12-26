@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/eclipse.html",
+      "destination": "/work/eclipse",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/work/eclipse",
+      "destination": "/eclipse.html"
+    }
+  ]
+}
