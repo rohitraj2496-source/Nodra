@@ -1,6 +1,6 @@
 const $=s=>document.querySelector(s), all=s=>document.querySelectorAll(s), annual=!!$('.year')
-const logo='<a class="logo" href="./">nodra<span>.</span></a>'
-$('header').innerHTML=logo+'<nav id="nav"><a href="./#work">Work</a><a href="./#expertise">Expertise</a><a href="partnerships.html" '+(annual?'aria-current="page"':'')+'>Annual partnerships</a></nav><button class="pill" data-brief>Start a project</button><button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>'
+const logo='<a class="logo" href="/">nodra<span>.</span></a>'
+$('header').innerHTML=logo+'<nav id="nav"><a href="/#work">Work</a><a href="/#expertise">Expertise</a><a href="/partnerships" '+(annual?'aria-current="page"':'')+'>Annual partnerships</a></nav><button class="pill" data-brief>Start a project</button><button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>'
 $('footer').innerHTML='<div class="label">Project enquiries</div><h2>What’s launching next<span>?</span></h2><button class="pill" data-brief="annual">Discuss an annual partnership</button> <button class="line" data-brief="single">Start a single project</button><div class="end">'+logo+'<a href="mailto:rohit@nodra.design">rohit@nodra.design</a><a href="https://wa.me/917011468325" target="_blank" rel="noopener noreferrer">WhatsApp +91 70114 68325</a><a href="#">Back to top</a></div>'
 document.body.insertAdjacentHTML('beforeend','<dialog aria-label="Project viewer"><button class="close" aria-label="Close">×</button><div id="view"></div></dialog>')
 const dlg=$('dialog'),view=$('#view')
